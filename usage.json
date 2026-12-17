@@ -1,0 +1,15 @@
+{
+  "workspace": "/home/ubuntu",
+  "sessions": 15,
+  "models": {
+    "gpt-5.3-codex": {
+      "input": 3738964,
+      "cache_write": 0,
+      "cache_read": 167270656,
+      "output": 630033,
+      "first": "2026-12-16T17:50:36.276Z",
+      "last": "2026-12-17T03:46:09.760Z",
+      "sessions": 15
+    }
+  }
+}

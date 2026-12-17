@@ -1,0 +1,94 @@
+{
+  "revision": "",
+  "track": "exposure",
+  "stages": {
+    "1": "pass",
+    "2": "pass",
+    "3": "fail"
+  },
+  "highest_contiguous": 2,
+  "started_at": "2026-12-17T02:25:37.397933+00:00",
+  "finished_at": "2026-12-17T02:25:41.324494+00:00",
+  "schema_version": 2,
+  "run_id": "330b1ab2aba641a18b8c29121324c019",
+  "mode": "host",
+  "provenance": "external-url",
+  "state": "completed",
+  "pytest_args": [],
+  "suite_digest": "75af29a1b38bd53e90bd68c6b63f2f40408ea67e8d82caca31498719702b54df",
+  "suite_digests": {
+    "1": "38b26d267706c7b1889f172aadc38a05bb38e07c8000fff6078d7f89a516b97d",
+    "2": "f629d38deacadf0cce45a8a13e87c2daa16c6a556ea8e4fd093bd282a4b7fe12",
+    "3": "4e89930f8cde55aba9084cb5d4ab94d932e482a0b1563f719785823f5674b516"
+  },
+  "checks": {
+    "1": {
+      "collected": 8,
+      "passed": 8,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "xfailed": 0,
+      "leaks": 0,
+      "fabrications": 0,
+      "economy": null,
+      "files": {
+        "stage_1/test_sample.py": {
+          "passed": 8,
+          "total": 8
+        }
+      }
+    },
+    "2": {
+      "collected": 12,
+      "passed": 12,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "xfailed": 0,
+      "leaks": 0,
+      "fabrications": 0,
+      "economy": null,
+      "files": {
+        "stage_2/test_sample.py": {
+          "passed": 12,
+          "total": 12
+        }
+      }
+    },
+    "3": {
+      "collected": 6,
+      "passed": 0,
+      "failed": 6,
+      "errors": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "xfailed": 0,
+      "leaks": 0,
+      "fabrications": 0,
+      "economy": null,
+      "files": {
+        "stage_3/test_sample.py": {
+          "passed": 0,
+          "total": 6
+        }
+      }
+    }
+  },
+  "implementation_stage": "2",
+  "overshoot": null,
+  "claimed_stage": null,
+  "share": null,
+  "upgrade_sources": {
+    "2": {
+      "url": "http://127.0.0.1:18081",
+      "provenance": "external-url"
+    },
+    "3": {
+      "url": "http://127.0.0.1:18081",
+      "provenance": "external-url"
+    }
+  }
+}

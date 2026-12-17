@@ -1,0 +1,11 @@
+$ docker run --rm --name df-runner-b493cc8fc9a0 --network df-run-1e0be78833db422fbc2b83d4ec633bc2 -v /home/ubuntu/repos/dark-factory-org:/work:ro -v /home/ubuntu/band-work/checks/public-final-isolated:/out -e PYTHONDONTWRITEBYTECODE=1 -e PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 -e COLUMNS=200 -w /work df-harness-runner python -m pytest challenges/exposure/test/stage_3 --base-url http://df-svc-0c98edc7aed5:8080 -p harness.plugin --rootdir challenges/exposure/test -q --control-dir /out/control --previous-base-url http://df-svc-7aea2ebf8a80:8080 --implementation-stage 3 --harness-summary /out/stage-3.counts.json
+
+......                                                                                                                                                                                           [100%]
+=========================================================================================== warnings summary ===========================================================================================
+../usr/local/lib/python3.12/site-packages/_pytest/cacheprovider.py:469
+  /usr/local/lib/python3.12/site-packages/_pytest/cacheprovider.py:469: PytestCacheWarning: cache could not write path /work/challenges/exposure/test/.pytest_cache/v/cache/nodeids: [Errno 30] Read-only file system: '/work/challenges/exposure/test/.pytest_cache/v/cache/nodeids'
+    config.cache.set("cache/nodeids", sorted(self.cached_nodeids))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+6 passed, 1 warning in 0.40s
+

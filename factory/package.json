@@ -1,0 +1,17 @@
+{
+  "name": "dark-factory-factory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "agent": "tsx src/agent.ts",
+    "setup": "node src/setup-band.mjs",
+    "postinstall": "node scripts/patch-band-sdk.mjs"
+  },
+  "dependencies": {
+    "@band-ai/sdk": "4.0.0",
+    "js-yaml": "4.1.0"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15"
+  }
+}

@@ -1,0 +1,1 @@
+ok — gates 1, 2 and the mandate part of gate 4 pass. Not checked here: gate 3 (stage-1/ builds and serves /health). Run: python -m harness run --track exposure --repo /home/ubuntu/repos/no-hands-factory --stage 1 --mode isolated
