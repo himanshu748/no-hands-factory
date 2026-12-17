@@ -42,7 +42,7 @@ One human dispatch goes into a BAND room. Four remote coding-agent seats — lea
 | [`evidence/`](evidence/) | Harness reports and key verification artifacts copied without alteration |
 | [`presentation/no-hands-factory.pdf`](presentation/no-hands-factory.pdf) | Submission presentation |
 
-Video: video link pending
+Video: https://youtu.be/tpaIIvGt_-M
 
 ## Repository layout
 
